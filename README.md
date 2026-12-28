@@ -1,5 +1,7 @@
 # Site Launch Audit MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yfdcbigb-site-launch-audit-mcp-993de796/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yfdcbigb-site-launch-audit-mcp-993de796)
+
 Free, read-only [Model Context Protocol](https://modelcontextprotocol.io) server for checking whether a public website is ready to launch.
 
 Remote endpoint (Streamable HTTP):
