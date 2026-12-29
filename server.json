@@ -4,7 +4,7 @@
   "title": "Site Launch Audit",
   "description": "Free read-only audits of AI visibility, email authentication, and security headers.",
   "version": "1.0.0",
-  "websiteUrl": "https://aeo-fixer.dafen5285.workers.dev/full-audit",
+  "websiteUrl": "https://github.com/yfdcbigb/site-launch-audit-mcp",
   "repository": {
     "url": "https://github.com/yfdcbigb/site-launch-audit-mcp",
     "source": "github"

@@ -1,0 +1,43 @@
+{
+  "name": "site-launch-audit-mcp",
+  "version": "1.1.0",
+  "description": "Local stdio MCP server for read-only website audits: AI visibility (AEO), email authentication and HTTP security headers. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "site-launch-audit-mcp": "bin/site-launch-audit-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "vendor/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "aeo",
+    "seo",
+    "llms.txt",
+    "spf",
+    "dkim",
+    "dmarc",
+    "security-headers"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yfdcbigb/site-launch-audit-mcp.git"
+  },
+  "homepage": "https://github.com/yfdcbigb/site-launch-audit-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/yfdcbigb/site-launch-audit-mcp/issues"
+  },
+  "author": "yfdcbigb",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
